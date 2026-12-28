@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>情侣影视 · 异地也要一起看电影</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23f2416b' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="logo" href="/">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="url(#lg)"/><defs><linearGradient id="lg" x1="2" y1="3" x2="22" y2="21"><stop stop-color="#0071e3"/><stop offset="0.55" stop-color="#7d55ff"/><stop offset="1" stop-color="#f2416b"/></linearGradient></defs></svg>
+      情侣影视
+    </a>
+    <div class="links">
+      <a href="/" class="active">首页</a>
+      <a href="/library.html">影库</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow">Couple Cinema</div>
+    <h1>相隔千里，<br /><span class="grad">也要一起看电影。</span></h1>
+    <p class="sub">
+      创建一个专属放映厅，把房间号发给 TA。播放、暂停、快进，两个人的画面始终同步；
+      再打开语音，就像 TA 坐在你身边。
+    </p>
+
+    <div class="hero-actions">
+      <div class="action-card">
+        <h3>创建放映厅</h3>
+        <p>新开一个二人小影院，然后把邀请链接发给 TA。</p>
+        <div class="row">
+          <input class="input" id="create-name" placeholder="你的昵称" maxlength="12" />
+          <button class="btn" id="btn-create">创建</button>
+        </div>
+      </div>
+      <div class="action-card">
+        <h3>加入放映厅</h3>
+        <p>收到 TA 的房间号了吗？输入后立刻入座。</p>
+        <div class="row">
+          <input class="input" id="join-code" placeholder="6 位房间号" maxlength="6" style="text-transform:uppercase" />
+          <button class="btn ghost" id="btn-join">加入</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <div class="ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+      </div>
+      <h4>同步播放</h4>
+      <p>任意一方播放、暂停、拖动进度或调整倍速，另一方即刻跟上，并自动校正进度漂移。</p>
+    </div>
+    <div class="feature">
+      <div class="ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
+      </div>
+      <h4>边看边语音</h4>
+      <p>内置点对点语音通话，独立音量调节，吐槽和心动都能第一时间分享。</p>
+    </div>
+    <div class="feature">
+      <div class="ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+      </div>
+      <h4>本地片源上传</h4>
+      <p>把自己收藏的电影传上来一起看，支持 mp4 / mkv / webm 等常见格式。</p>
+    </div>
+    <div class="feature">
+      <div class="ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><line x1="7" y1="4" x2="7" y2="20"/><line x1="17" y1="4" x2="17" y2="20"/><line x1="2" y1="12" x2="7" y2="12"/><line x1="17" y1="12" x2="22" y2="12"/></svg>
+      </div>
+      <h4>在线影库</h4>
+      <p>内置分类影库，支持一键采集扩充片源，想看什么随时切换。</p>
+    </div>
+  </section>
+
+  <footer class="footer">情侣影视 · 为每一对异地恋而做</footer>
+
+  <script src="/js/common.js"></script>
+  <script>
+    const nameInput = document.getElementById('create-name');
+    nameInput.value = CC.getName() || '';
+
+    document.getElementById('btn-create').onclick = async () => {
+      const name = nameInput.value.trim();
+      if (!name) return nameInput.focus();
+      CC.setName(name);
+      const res = await fetch('/api/rooms', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+      const { code } = await res.json();
+      location.href = '/room.html?room=' + code;
+    };
+
+    const joinInput = document.getElementById('join-code');
+    const doJoin = async () => {
+      const code = joinInput.value.trim().toUpperCase();
+      if (code.length < 6) return joinInput.focus();
+      const res = await fetch('/api/rooms/' + code);
+      if (!res.ok) { alert('房间不存在，请核对房间号'); return; }
+      location.href = '/room.html?room=' + code;
+    };
+    document.getElementById('btn-join').onclick = doJoin;
+    joinInput.addEventListener('keydown', (e) => e.key === 'Enter' && doJoin());
+  </script>
+</body>
+</html>

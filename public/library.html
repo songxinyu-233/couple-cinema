@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>影库 · 情侣影视</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23f2416b' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="logo" href="/"><svg viewBox="0 0 24 24" fill="none" style="width:18px;height:18px"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="url(#lg)"/><defs><linearGradient id="lg" x1="2" y1="3" x2="22" y2="21"><stop stop-color="#0071e3"/><stop offset="0.55" stop-color="#7d55ff"/><stop offset="1" stop-color="#f2416b"/></linearGradient></defs></svg>情侣影视</a>
+    <div class="links">
+      <a href="/">首页</a>
+      <a href="/library.html" class="active">影库</a>
+    </div>
+  </nav>
+
+  <div class="lib-wrap">
+    <div class="lib-head">
+      <h2>在线影库</h2>
+      <input class="input search" id="search" placeholder="搜索片名…" />
+    </div>
+    <div class="cat-chips" id="cats"></div>
+    <div class="movie-grid" id="grid"></div>
+    <div class="empty-tip" id="empty" style="display:none">
+      没有找到影片。<br />
+      提示：运行 <code>npm run collect -- --api &lt;资源站API&gt;</code> 可以批量采集几百部电影入库。
+    </div>
+  </div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/library.js"></script>
+</body>
+</html>

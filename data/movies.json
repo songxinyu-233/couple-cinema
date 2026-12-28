@@ -1,0 +1,37 @@
+{
+  "note": "演示影库：预置开源影片（部分已下载到 public/demo 本地兜底，保证开箱即用）。运行 npm run collect -- --api <资源站API> 可批量采集几百部影片入库。",
+  "movies": [
+    {
+      "id": "demo-sintel-local",
+      "name": "辛特尔·预告片 Sintel",
+      "category": "动画",
+      "year": "2010",
+      "desc": "Blender 开源电影预告：少女辛特尔跨越千山寻找她的小龙。本片已内置在本地，无需外网即可播放，适合第一次测试同步观影。",
+      "url": "/demo/sintel-trailer.mp4"
+    },
+    {
+      "id": "demo-bbb-local",
+      "name": "大雄兔·片段 Big Buck Bunny",
+      "category": "动画",
+      "year": "2008",
+      "desc": "开源动画短片片段，已内置在本地。画面明亮流畅，适合快速测试播放、快进和语音功能。",
+      "url": "/demo/big-buck-bunny-clip.mp4"
+    },
+    {
+      "id": "demo-bbb-hls",
+      "name": "大雄兔·完整版（HLS 流媒体）",
+      "category": "动画",
+      "year": "2008",
+      "desc": "m3u8 流媒体格式演示：采集入库的在线电影大多是这种格式，用它验证在线片源的播放效果。",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+    },
+    {
+      "id": "demo-oceans",
+      "name": "海洋 Oceans·选段",
+      "category": "纪录片",
+      "year": "2010",
+      "desc": "在线 mp4 演示片源：蔚蓝深海与鲸群同游，适合安静的夜晚一起放空。",
+      "url": "https://vjs.zencdn.net/v/oceans.mp4"
+    }
+  ]
+}
